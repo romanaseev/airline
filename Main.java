@@ -8,7 +8,7 @@ public class Main {
 
     public static void main(String[] args) {
         while (true) {
-            System.out.println("\nБронирование авиабилетов);
+            System.out.println("\nБронирование авиабилетов");
             System.out.println("1. Показать все рейсы");
             System.out.println("2. Выбрать маршрут и купить билет");
             System.out.println("3. Мои билеты");
